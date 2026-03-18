@@ -1,0 +1,16 @@
+<app-shell-header
+  [leftOpen]="leftOpen()"
+  (toggleLeft)="toggleLeft()"
+  (toggleRight)="toggleRight()" />
+
+<app-shell-nav [open]="leftOpen()" />
+
+<main [class]="mainClass()">
+  <div class="p-6">
+    <router-outlet />
+  </div>
+</main>
+
+<app-shell-settings [open]="rightOpen()" />
+
+<app-shell-footer />

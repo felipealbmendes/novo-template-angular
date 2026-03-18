@@ -1,0 +1,21 @@
+<header class="fixed top-0 left-0 right-0 h-14 flex items-center z-50 shadow-lg">
+
+  <div [class]="leftSectionClass()">
+  </div>
+
+  <button
+    [class]="toggleBtnClass()"
+    (click)="toggleLeft.emit()"
+    aria-label="Alternar menu">
+    <span>Menu</span>
+  </button>
+
+  <div class="flex-1 flex items-center justify-end px-4 bg-white h-full">
+    <button
+      (click)="toggleRight.emit()"
+      aria-label="Alternar menu direito">
+      <span>Configurações</span>
+    </button>
+  </div>
+
+</header>
