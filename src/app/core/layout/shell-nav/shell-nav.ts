@@ -4,7 +4,7 @@ import { RouterLink } from '@angular/router';
 @Component({
   selector: 'app-shell-nav',
   standalone: true,
-  imports: [RouterLink],
+  // imports: [RouterLink],
   templateUrl: 'shell-nav.html',
 })
 export class ShellNav {
