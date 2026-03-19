@@ -8,7 +8,7 @@ export const routes: Routes = [
   {
     path: '',
     component: AppShell,
-    canActivate: [authGuard],
+    //canActivate: [authGuard],
     children: [],
   },
 ];
