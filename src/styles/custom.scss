@@ -127,3 +127,25 @@ body {
 .collapsed~.menu-superior {
     margin-left: var(--sidebar-width-collapsed-superior);
 }
+
+.titulo-superior {
+  font-size: 15px;
+  color: #f44336;
+  font-weight: bold;
+}
+
+.subtitulo-superior {
+  color: #727272;
+  font-size: 14px;
+  margin-left: 2px;
+}
+
+.sistema-superior {
+  font-family: 'Segoe UI';
+    color: #727272;
+    font-size: 23px;
+    font-weight: 500;
+    padding-left: 13px;
+    border-left: 1px solid #ccc;
+    margin-left: 9px;
+}
